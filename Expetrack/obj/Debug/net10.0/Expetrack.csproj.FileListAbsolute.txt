@@ -1,0 +1,17 @@
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\bin\Debug\net10.0\Expetrack.exe
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\bin\Debug\net10.0\Expetrack.deps.json
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\bin\Debug\net10.0\Expetrack.runtimeconfig.json
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\bin\Debug\net10.0\Expetrack.dll
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\bin\Debug\net10.0\Expetrack.pdb
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\bin\Debug\net10.0\CsvHelper.dll
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.csproj.AssemblyReference.cache
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.AssemblyInfoInputs.cache
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.AssemblyInfo.cs
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.csproj.CoreCompileInputs.cache
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.csproj.Up2Date
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.dll
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\refint\Expetrack.dll
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.pdb
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\Expetrack.genruntimeconfig.cache
+C:\Users\tomas\Documents\dev\expetrack\Expetrack\obj\Debug\net10.0\ref\Expetrack.dll
